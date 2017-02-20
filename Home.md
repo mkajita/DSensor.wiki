@@ -21,7 +21,7 @@
 * 土壌センサー：SEN0114
 * A/Dコンバータ：MCP3208-CI/P
 * OS：Rasbian
-* 言語：JavaScript?
+* 言語：Python
 
 ## 参考
 * Raspberry Pi 2 向け A/D 変換 : Node.js で土壌湿度センサーを制御してみた  
