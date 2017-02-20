@@ -23,6 +23,15 @@
 * OS：Rasbian
 * 言語：Python
 
+## 開発ツール
+### フロントエンド
+* eclipse 4.6 (Java or Ultimate)  
+  http://mergedoc.osdn.jp/
+
+### バックエンド
+* XAMPP (Apache + MariaDB + PHPのオールインワン開発環境) ※hoshiおすすめ  
+  https://www.apachefriends.org/jp/index.html
+
 ## 参考
 * Raspberry Pi 2 向け A/D 変換 : Node.js で土壌湿度センサーを制御してみた  
 http://dev.classmethod.jp/server-side/node-js-server-side/raspberry-pi-2-ad-convert-nodejs/  
