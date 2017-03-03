@@ -13,14 +13,14 @@
 ### バックエンド
 * OS：CentOS (最新版？)
 * Webサーバ：Apache (最新版？)
-* 言語：PHP
+* 言語：PHP (最新版？)
 * DB：PostgreSQL (最新版？)
 
 ### センサー
 * ボード：Raspberry Pi 2 Model B
 * 土壌センサー：SEN0114
 * A/Dコンバータ：MCP3208-CI/P
-* OS：Rasbian
+* OS：Rasbian (最新版？)
 * 言語：Python 3
 
 ## 開発ツール
