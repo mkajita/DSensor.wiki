@@ -21,7 +21,7 @@
 * 土壌センサー：SEN0114
 * A/Dコンバータ：MCP3208-CI/P
 * OS：Rasbian
-* 言語：Python
+* 言語：Python 3
 
 ## 開発ツール
 ### フロントエンド
